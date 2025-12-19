@@ -10,13 +10,15 @@ O objetivo é identificar padrões de consumo e segmentar clientes com base em c
 - `consumo_energia.txt`: Arquivo de dados de consumo de energia.
 - `requirements.txt`: Lista de dependências Python necessárias para executar o notebook.
 
+
 ## Como Executar
 1. Instale as dependências:
    ```bash
    pip install -r requirements.txt
    ```
-2. Abra o notebook `Clusterizacao.ipynb` em um ambiente Jupyter.
-3. Execute as células sequencialmente.
+2. Descompacte o arquivo `consumo_energia.zip` para obter `consumo_energia.txt` na mesma pasta do notebook.
+3. Abra o notebook `Clusterizacao.ipynb` em um ambiente Jupyter.
+4. Execute as células sequencialmente.
 
 ## Fonte dos Dados
 - [UCI Machine Learning Repository - Individual household electric power consumption](https://archive.ics.uci.edu/ml/datasets/Individual+household+electric+power+consumption)
